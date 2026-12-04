@@ -329,6 +329,27 @@
       "links": {},
       "thumb": "images/self_reflective_bench.png"
     },
+    "tan2026hyperharness": {
+      "pillar": "action",
+      "selected": false,
+      "venue": "arXiv",
+      "preprint": true,
+      "links": {
+        "Paper": "https://arxiv.org/abs/2611.29062",
+        "Code": "https://github.com/TamSiuhin/hyperharness-code",
+        "Project": "https://zhaoxuan.info/hyperharness/"
+      }
+    },
+    "yuan2026priority": {
+      "pillar": "other",
+      "selected": false,
+      "venue": "arXiv",
+      "preprint": true,
+      "links": {
+        "Paper": "https://arxiv.org/abs/2610.34862",
+        "Project": "https://xiangchi-yuan.github.io/papo-project/"
+      }
+    },
     "bai2026inferencetime": {
       "pillar": "response",
       "selected": false,
